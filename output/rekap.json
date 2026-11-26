@@ -1,0 +1,12 @@
+{
+    "jumlah_data_awal": 7,
+    "jumlah_buku_unik": 6,
+    "jumlah_duplikat": 1,
+    "total_stok": 20,
+    "jumlah_per_kategori": {
+        "Ekonomi": 1,
+        "Pendidikan": 1,
+        "Sejarah": 1,
+        "Teknologi": 3
+    }
+}
